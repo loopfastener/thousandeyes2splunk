@@ -1,0 +1,28 @@
+services:
+  telegraf-mqtt2hec:
+    image: telegraf:1.34.4
+    container_name: telegraf
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./telegraf.conf:/etc/telegraf/telegraf.conf:ro
+      - ./conf.d:/etc/telegraf/telegraf.d:ro
+    command:
+      - --config
+      - /etc/telegraf/telegraf.conf
+      - --config-directory
+      - /etc/telegraf/telegraf.d
+    healthcheck:
+      test: ["CMD-SHELL", "telegraf --version >/dev/null 2>&1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks:
+      - mqtt2hec_net
+
+networks:
+  mqtt2hec_net:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.host_binding_ipv4: "${HOST_BIND_IP:-0.0.0.0}"

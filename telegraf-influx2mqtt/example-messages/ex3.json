@@ -1,0 +1,34 @@
+{
+    "fields": {
+        "completion": 100
+    },
+    "name": "web.page_load",
+    "tags": {
+        "Health Overview Dashboard": "Health Overview Dashboard",
+        "Splunk": "Splunk",
+        "Web Page": "Web Page",
+        "host": "unknown",
+        "index": "default",
+        "metric_type": "Gauge",
+        "server.address": "sva.de",
+        "server.port": "443",
+        "source": "ThousandEyesBigData",
+        "sourcetype": "ThousandEyes",
+        "sva.de": "sva.de",
+        "thousandeyes.account.id": "281474976717588",
+        "thousandeyes.data.version": "v2",
+        "thousandeyes.permalink": "https://app.thousandeyes.com/network-app-synthetics/views?__a=281474976717588\u0026agentId=7\u0026teRegion=1\u0026testId=281474976836567",
+        "thousandeyes.source.agent.geo.country.iso_code": "NL",
+        "thousandeyes.source.agent.geo.region.iso_code": "07",
+        "thousandeyes.source.agent.geoname.id": "2759794",
+        "thousandeyes.source.agent.id": "7",
+        "thousandeyes.source.agent.location": "Amsterdam, Netherlands",
+        "thousandeyes.source.agent.name": "Amsterdam, Netherlands",
+        "thousandeyes.stream.id": "7ff2ef90-e332-404b-b2d3-a848b2092741",
+        "thousandeyes.test.domain": "cea",
+        "thousandeyes.test.id": "281474976836567",
+        "thousandeyes.test.name": "sva.de - Page Load",
+        "thousandeyes.test.type": "page-load"
+    },
+    "timestamp": 1764201063
+}
